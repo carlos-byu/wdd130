@@ -307,3 +307,39 @@ td {
         gap: 5px;
     }
 }
+
+@media (max-width: 768px) {
+    .hero {
+        height: auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    .hero img {
+        position: static !important;
+        order: 1;
+    }
+
+    .hero h1 {
+        position: static !important;
+        order: 2;
+        color: #003366 !important;
+        background: white !important;
+        padding: 15px;
+    }
+
+    .hero article {
+        position: static !important;
+        order: 3;
+        background: white !important;
+        color: black !important;
+        display: block !important;
+    }
+
+    .hero article p,
+    .hero article img {
+        position: static !important;
+        width: 100% !important;
+        color: black !important;
+    }
+}
