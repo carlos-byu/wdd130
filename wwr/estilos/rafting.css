@@ -271,3 +271,39 @@ td {
         grid-template-columns: 1fr !important;
     }
 }
+
+@media (max-width: 768px) {
+
+    /* Tudo que é grid vira 1 coluna no celular */
+    main section,
+    .hero,
+    .historia,
+    .sobre-hero,
+    .conteudo {
+        grid-template-columns: 1fr !important;
+        flex-direction: column !important;
+        text-align: center;
+    }
+
+    /* Galeria vira 2 por linha */
+    .aventura,
+    .galeria,
+    .gallery,
+    .aventura-galeria {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 10px;
+    }
+
+    /* Fotos não estouram */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Menu um embaixo do outro */
+    header nav {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
