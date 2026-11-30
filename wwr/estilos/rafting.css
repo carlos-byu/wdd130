@@ -181,3 +181,78 @@ header nav a:hover {
     border-bottom: 3px solid var(--accent2-color);
     padding-bottom: 5px;
 }
+
+/* HOME */
+.hero {
+    position: relative;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 40%;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: white;
+}
+
+.newsletter,
+.cta {
+    text-align: center;
+    padding: 20px;
+}
+
+.grid-home {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    align-items: center;
+}
+
+.grid-home img {
+    width: 100%;
+}
+
+/* TRIPS */
+.trips-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.trips-grid img {
+    width: 100%;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.hero img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.grid-home img,
+.trips-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.trips-grid > div {
+    background: white;
+    padding: 10px;
+}
