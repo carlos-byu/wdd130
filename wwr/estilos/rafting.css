@@ -258,88 +258,78 @@ td {
 }
 
 @media (max-width: 768px) {
-
-    .galeria,
-    .gallery,
-    .grid-galeria {
-        grid-template-columns: 1fr 1fr !important;
-    }
-
-    .conteudo,
-    .historia-conteudo,
-    .sobre-conteudo {
+    header {
         grid-template-columns: 1fr !important;
-    }
-}
-
-@media (max-width: 768px) {
-
-    /* Tudo que é grid vira 1 coluna no celular */
-    main section,
-    .hero,
-    .historia,
-    .sobre-hero,
-    .conteudo {
-        grid-template-columns: 1fr !important;
-        flex-direction: column !important;
         text-align: center;
     }
 
-    /* Galeria vira 2 por linha */
-    .aventura,
-    .galeria,
-    .gallery,
-    .aventura-galeria {
-        display: grid !important;
-        grid-template-columns: 1fr 1fr !important;
-        gap: 10px;
+    header img {
+        margin: 0 auto;
     }
 
-    /* Fotos não estouram */
-    img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    /* Menu um embaixo do outro */
     header nav {
         flex-direction: column;
         gap: 5px;
     }
-}
 
-@media (max-width: 768px) {
+    /* HERO - o topo que tá cortando */
     .hero {
+        display: block !important;
         height: auto !important;
-        display: flex !important;
-        flex-direction: column !important;
     }
 
     .hero img {
-        position: static !important;
-        order: 1;
+        height: 250px !important;
+        object-fit: cover;
     }
 
     .hero h1 {
         position: static !important;
-        order: 2;
-        color: #003366 !important;
-        background: white !important;
-        padding: 15px;
+        background: var(--primary-color) !important;
+        color: white !important;
+        margin: 0 !important;
+        padding: 15px !important;
     }
 
     .hero article {
         position: static !important;
-        order: 3;
-        background: white !important;
-        color: black !important;
         display: block !important;
+        margin: 0 !important;
+        border-left: none;
+        border-top: 6px solid var(--accent1-color);
     }
 
-    .hero article p,
     .hero article img {
-        position: static !important;
         width: 100% !important;
-        color: black !important;
+        max-width: 250px;
+        margin: 0 auto 10px auto;
+        display: block;
+    }
+
+    /* HISTORIA - vira 1 coluna */
+    .historia {
+        grid-template-columns: 1fr !important;
+    }
+
+    .historia h2 {
+        grid-column: auto !important;
+    }
+
+    /* GALERIA - 2 por linha */
+    .galeria {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    /* HOME e TRIPS */
+    .grid-home,
+    .trips-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
     }
 }
