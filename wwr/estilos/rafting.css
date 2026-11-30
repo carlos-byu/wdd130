@@ -256,3 +256,18 @@ td {
     background: white;
     padding: 10px;
 }
+
+@media (max-width: 768px) {
+
+    .galeria,
+    .gallery,
+    .grid-galeria {
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    .conteudo,
+    .historia-conteudo,
+    .sobre-conteudo {
+        grid-template-columns: 1fr !important;
+    }
+}
