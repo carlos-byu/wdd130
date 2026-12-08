@@ -1,0 +1,45 @@
+CSE 111 Proposta para um Programa Escolhido pelo Estudante
+
+    (Esta é uma proposta. Todas as propostas são escritas com o nosso melhor
+    conhecimento no início de um projeto. À medida que avançamos do início
+    ao fim de um projeto, adquirimos mais conhecimento e mudamos algumas
+    das ideias propostas. Isso faz parte da conclusão de qualquer projeto
+    e não há problema. No entanto, ainda precisamos escrever uma proposta
+    para que nossos professores ou supervisores saibam o que pretendemos
+    fazer. Por favor, responda a cada uma das perguntas a seguir da melhor
+    forma possível com base no seu conhecimento.)
+
+1. Qual é o título do seu programa?
+   
+  * Controle de Despesas Mensais 
+
+2. Que problema do mundo real o seu programa vai abordar ou ajudar a resolver?
+    
+  * Muitas pessoas nao sabem para onde o seu dinheiro vai no fim do mes. Meu programa vai ler um arquivo csv com as despesas,
+   calcular o total gasto, a media por categoria e mostrar onde a pessoa esta gastando mais, para ela conseguir economizar.
+
+3. O que você aprenderá ao desenvolver este programa?
+
+  * Vou aprender a ler e escrever arquivos csv, trabalhar com listas e dicionarios, separar o programa em funcoes pequenas que recebem
+   parametros e retornam resultado, e escrever funcoes de teste com pytest para garantir que os calculos estao certos.
+
+4. Quais módulos Python o seu programa usará?
+
+   * csv, pytest.
+
+5.Liste os nomes das funções de que você precisará.
+
+ * main() - controla o programa, pede o nome do arquivo e mostra os resultados
+ * read_expenses(filename) - le o arquivo csv e retorna uma lista de dicionarios com as despesas
+ * calculate_total(expenses) - recebe a lista e retorna o total gasto
+ * calculate_average(expenses) - recebe a lista e retorna a media das despesas
+ * find_largest_expense(expenses) - recebe a lista e retorna a maior despesa
+ * filter_by_category(expenses, category) - recebe a lista e uma categoria e retorna so as despesas daquela categoria
+ * display_summary(total, average, largest) - mostra os resultados na tela
+
+6. Liste os nomes das funções de teste que você escreverá.
+
+ * test_calculate_total()
+ * test_calculate_average()
+ * test_find_largest_expense()
+ * test_filter_by_category()
